@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Wikipedia PDF Summarizer",
+  "version": "3.0.0",
+  "description": "Summarize Wikipedia pages to PDF using local algorithm - No API required",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.wikipedia.org/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Wikipedia PDF Summarizer"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

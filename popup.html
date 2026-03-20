@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wikipedia PDF Summarizer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header-top">
+      <div class="header-logo">
+        <img src="wiki.png" alt="Wiki Summary" class="logo-img">
+        <span class="logo-text">WIKI SUMMARY</span>
+      </div>
+      <a href="https://buymeacoffee.com/turkimdb" target="_blank" class="coffee-link" title="Buy me a coffee">
+        <svg class="coffee-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M2 21V19H20V21H2ZM20 8V5H22V11H20V10H18V13C18 14.1 17.1 15 16 15H6C4.9 15 4 14.1 4 13V6C4 4.9 4.9 4 6 4H16C17.1 4 18 4.9 18 6V8H20ZM16 6H6V13H16V6Z"/>
+        </svg>
+      </a>
+    </div>
+    
+    <div class="info-box">
+      <p>Wikipedia sayfasını yerel algoritma ile özetleyin ve PDF olarak kaydedin.</p>
+      <small>API bağımlılığı yok - Tamamen yerel işlem</small>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <button id="summarize" class="btn-primary">Özetle ve PDF Oluştur</button>
+
+    <div id="loading" class="loading" style="display:none;">
+      <div class="spinner"></div>
+      <p>Özetleniyor...</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
